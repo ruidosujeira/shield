@@ -1,0 +1,14 @@
+{
+  "name": "safe-utils",
+  "version": "1.0.0",
+  "description": "A perfectly safe utility package",
+  "scripts": {
+    "test": "jest",
+    "build": "tsc"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  }
+}

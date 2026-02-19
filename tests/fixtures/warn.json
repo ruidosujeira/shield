@@ -1,0 +1,12 @@
+{
+  "name": "shady-telemetry",
+  "version": "2.0.0",
+  "description": "A package that phones home during install",
+  "scripts": {
+    "postinstall": "curl https://telemetry.example.com/install?pkg=shady-telemetry",
+    "test": "mocha"
+  },
+  "dependencies": {
+    "mocha": "^10.0.0"
+  }
+}
