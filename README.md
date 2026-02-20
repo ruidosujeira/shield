@@ -2,6 +2,10 @@
 
 **Intercept npm installs. Analyze lifecycle scripts. Block supply chain attacks.**
 
+![Rust](https://img.shields.io/badge/built%20with-Rust-orange)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Version](https://img.shields.io/badge/version-0.1.0-green)
+
 Shield fetches npm packages, statically analyzes `preinstall`, `install`, and `postinstall` scripts — including referenced source files — and shows you exactly what they do before anything executes.
 
 ![shield analyzing esbuild](assets/demo.gif)
@@ -117,6 +121,17 @@ src/
 ├── reporter.rs    # Colored terminal output
 └── prompt.rs      # User confirmation + npm install
 ```
+
+## Roadmap
+
+- [ ] pnpm and yarn support
+- [ ] GitHub Action for CI integration
+- [ ] `--ci` mode (non-interactive, exit code based on findings)
+- [ ] Sandboxed script execution as alternative to blocking
+- [ ] Transitive dependency scanning (full dependency tree)
+- [ ] SBOM generation from analysis results
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for good first issues to get started.
 
 ## License
 
